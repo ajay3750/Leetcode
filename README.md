@@ -47,6 +47,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ajay3750/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ajay3750/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ajay3750/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ajay3750/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ajay3750/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/ajay3750/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ajay3750/Leetcode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -244,6 +245,7 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ajay3750/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/ajay3750/Leetcode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/ajay3750/Leetcode/tree/master/3886-sum-of-sortable-integers) |
 ## Linked List
 |  |
