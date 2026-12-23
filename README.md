@@ -65,6 +65,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/ajay3750/Leetcode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/ajay3750/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2262-total-appeal-of-a-string](https://github.com/ajay3750/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ajay3750/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ajay3750/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/ajay3750/Leetcode/tree/master/2747-count-zero-request-servers) |
@@ -146,6 +147,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ajay3750/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ajay3750/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ajay3750/Leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/ajay3750/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/ajay3750/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/ajay3750/Leetcode/tree/master/2409-count-days-spent-together) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ajay3750/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -189,6 +191,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ajay3750/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ajay3750/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ajay3750/Leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/ajay3750/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ajay3750/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ajay3750/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3693-climbing-stairs-ii](https://github.com/ajay3750/Leetcode/tree/master/3693-climbing-stairs-ii) |
