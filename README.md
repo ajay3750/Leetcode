@@ -94,6 +94,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ajay3750/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ajay3750/Leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ajay3750/Leetcode/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ajay3750/Leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -122,6 +123,7 @@
 | [0319-bulb-switcher](https://github.com/ajay3750/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ajay3750/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ajay3750/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/ajay3750/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ajay3750/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ajay3750/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ajay3750/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -317,6 +319,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ajay3750/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ajay3750/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ajay3750/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ajay3750/Leetcode/tree/master/1267-count-servers-that-communicate) |
@@ -326,6 +329,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ajay3750/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ajay3750/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ajay3750/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ajay3750/Leetcode/tree/master/1267-count-servers-that-communicate) |
