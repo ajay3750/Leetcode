@@ -250,6 +250,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ajay3750/Leetcode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ajay3750/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ajay3750/Leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ajay3750/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -431,4 +432,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ajay3750/Leetcode/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ajay3750/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
