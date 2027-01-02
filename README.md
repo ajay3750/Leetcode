@@ -69,6 +69,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/ajay3750/Leetcode/tree/master/0049-group-anagrams) |
 | [1202-smallest-string-with-swaps](https://github.com/ajay3750/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ajay3750/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ajay3750/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/ajay3750/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/ajay3750/Leetcode/tree/master/2295-replace-elements-in-an-array) |
@@ -155,6 +156,7 @@
 | [1071-greatest-common-divisor-of-strings](https://github.com/ajay3750/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/ajay3750/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/ajay3750/Leetcode/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ajay3750/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ajay3750/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ajay3750/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ajay3750/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
